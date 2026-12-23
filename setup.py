@@ -27,9 +27,10 @@ setup(
     long_description=open("README.md").read(),
     long_description_content_type="text/markdown",
     url="https://github.com/Proton1917/video-format-converter",
+    license="MITNC-1.0",
+    license_files=["LICENSE"],
     classifiers=[
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
         "Environment :: Console",
         "Topic :: Multimedia :: Video :: Conversion",

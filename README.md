@@ -159,3 +159,7 @@ video-converter
 # Web 界面模式
 video-converter-serve
 ```
+
+## 许可证
+
+本仓库原创内容采用 [MITNC-1.0](LICENSE)（`LicenseRef-MITNC-1.0`）。此前版本已授予的 MIT 权利继续有效；第三方材料及依赖沿用各自的许可证。
